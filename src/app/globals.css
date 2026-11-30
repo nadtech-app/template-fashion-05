@@ -1,20 +1,6 @@
-@import "tailwindcss";
-
-@theme {
-  --font-sans: "Nunito", sans-serif;
-  --font-heading: "Baloo 2", sans-serif;
-  --color-primary: #f2487a;
-  --color-navy: #2b2d52;
-  --color-copy: #4a4452;
-}
-
-body { margin: 0; color: #4a4452; font-family: "Nunito", sans-serif; font-size: 15px; }
-h1, h2, h3 { font-family: "Baloo 2", sans-serif; }
-a { color: inherit; text-decoration: none; }
-
-.detail-content { line-height: 1.8; }
-.detail-content :is(p, ul, ol, table, h1, h2, h3, h4) { margin: 0 0 1rem; }
-.detail-content :is(h1, h2, h3, h4) { color: #2b2d52; font-weight: 700; }
-.detail-content :is(img, video) { height: auto; max-width: 100%; }
-.detail-content ul { list-style: disc; padding-left: 1.5rem; }
-.detail-content ol { list-style: decimal; padding-left: 1.5rem; }
+/* Tailwind without preflight, scanning only our own code: the cloned HTML in src/data ships its own CSS. */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities) source(none);
+@source "../app";
+@source "../components";
