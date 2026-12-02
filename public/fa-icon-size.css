@@ -1,0 +1,5 @@
+/* Generated: carries theme svg sizing/colour over to Font Awesome <i> icons. */
+.ega-store-locator .ega-media__left i[class*="fa-"]{font-size:28px;line-height:1}
+.coupon-ticket__copy-btn i[class*="fa-"]{font-size:1.6rem;line-height:1}
+@media (min-width: 768px){.scrolling-promotion__item i[class*="fa-"]{font-size:var(--image-height, 100%);line-height:1}}
+.product-contact__chip i[class*="fa-"]{font-size:1.5rem;line-height:1}
